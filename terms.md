@@ -1,25 +1,19 @@
 ---
-title: Privacy Policy
+title: Terms of Service
 ---
 
-# RACKS-BACKUP Privacy Policy
+# RACKS-BACKUP Terms of Service
 
-RACKS-BACKUP is a personal automated backup application.
+RACKS-BACKUP is intended for the owner's personal use.
 
-The application uses Google Drive API through rclone
-to create, access and manage its own backup files.
+Its purpose is automated backup of public market
+research data to the owner's Google Drive account.
 
-Backups contain publicly available cryptocurrency
-market research data and related operational records.
+The application does not provide financial advice,
+execute trades or access exchange accounts.
 
-Google OAuth credentials are stored on the owner's VPS
-for authentication and automated backup purposes.
+No guarantee of uninterrupted service or data
+availability is provided.
 
-Google user data is not sold or shared with third-party
-advertisers, and is not used to train AI models.
-
-The owner can revoke access through Google Account
-security settings and delete backup files from Google Drive.
-
-Contact: the application support email displayed
-on the Google OAuth consent screen.
+The owner is responsible for maintaining and
+verifying backup integrity and access permissions.
